@@ -1,0 +1,7 @@
+{
+  "number_of_columns": 39,
+  "number_of_drifted_columns": 6,
+  "share_drifted": 0.1538,
+  "dataset_drift": false,
+  "prediction_psi": 0.2954
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-08-18T12:25:53.855949+00:00",
+  "triggered": true,
+  "reasons": [
+    "prediction PSI 0.295 > 0.2"
+  ],
+  "drift_summary": {
+    "number_of_columns": 39,
+    "number_of_drifted_columns": 6,
+    "share_drifted": 0.1538,
+    "dataset_drift": false,
+    "prediction_psi": 0.2954
+  },
+  "retrained_model": "logistic_regression_baseline",
+  "new_test_metrics": {
+    "roc_auc": 0.644,
+    "pr_auc": 0.1654,
+    "f1": 0.2166,
+    "recall": 0.5171,
+    "precision": 0.137,
+    "accuracy": 0.6645
+  }
+}
