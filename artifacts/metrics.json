@@ -1,6 +1,6 @@
 {
   "best_model": "logistic_regression_baseline",
-  "registered_version": 9,
+  "registered_version": 10,
   "validation": {
     "logistic_regression_baseline": {
       "roc_auc": 0.6538,
